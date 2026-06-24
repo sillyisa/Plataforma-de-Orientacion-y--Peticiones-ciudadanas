@@ -1,0 +1,30 @@
+{
+  "name": "plataforma-de-orientacion-y--peticiones-ciudadanas",
+  "version": "1.0.0",
+  "description": "Un proyecto real necesita método, tablero, roles, código, evidencia y limites.",
+  "main": "server.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+  "start": "node server.js",
+  "dev": "node server.js"
+  
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sillyisa/Plataforma-de-Orientacion-y--Peticiones-ciudadanas.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/sillyisa/Plataforma-de-Orientacion-y--Peticiones-ciudadanas/issues"
+  },
+  "homepage": "https://github.com/sillyisa/Plataforma-de-Orientacion-y--Peticiones-ciudadanas#readme",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1"
+  }
+}
