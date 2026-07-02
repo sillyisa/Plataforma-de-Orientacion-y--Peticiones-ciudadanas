@@ -16,6 +16,7 @@ app.use(express.urlencoded({ extended: true }));
 app.use(express.static(path.join(__dirname, "public")));
 
 app.use("/api/peticiones", peticionesRoutes);
+app.use("/api/auth", authRoutes);
 app.get("/", (req, res) => {
   res.send(`
     <h1>${APP_NAME}</h1>
