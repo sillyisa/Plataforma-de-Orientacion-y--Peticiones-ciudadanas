@@ -7,9 +7,8 @@
     "doc": "docs"
   },
   "scripts": {
-  "start": "node server.js",
-  "dev": "node server.js"
-  
+    "start": "node server.js",
+    "dev": "node server.js"
   },
   "repository": {
     "type": "git",
@@ -24,6 +23,7 @@
   },
   "homepage": "https://github.com/sillyisa/Plataforma-de-Orientacion-y--Peticiones-ciudadanas#readme",
   "dependencies": {
+    "docx": "^9.7.1",
     "dotenv": "^17.4.2",
     "express": "^5.2.1"
   }
